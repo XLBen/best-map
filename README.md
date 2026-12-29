@@ -1,5 +1,19 @@
 # 架空世界编辑器（map_2）
 
+## English overview
+
+**Worldbuilding map editor** — a browser-based procedural map generator and interactive spatial editor for fictional worlds and game development.
+
+- Generates regional or global terrain and derives climate, hydrology and biomes, with downstream updates when inputs change.
+- Provides editing tools for coastlines, elevations, rivers, provinces, place names and other geographic features, with undo/redo and configurable world-generation rules.
+- Supports PNG and game-data exports, browser-local persistence, and offline/PWA use.
+- Built with TypeScript, Preact, Vite and geographic algorithms, with deterministic golden tests, CLI generation, benchmarking and browser smoke tests.
+
+**Engineering focus:** spatial data pipelines, dependency-aware regeneration, reproducibility, interactive editing and performance testing.
+
+**Run locally:** install Node.js LTS, then run `npm install` and `npm run dev`. Use `npm run test:fast` for the fast test suite and `npm run build` for type checking and production bundling. See the detailed Chinese documentation below.
+
+
 给写架空世界的作者用的地图工具：几秒钟生成一片像真实世界的海陆（一块地区或整个星球），然后自己放岛、画陆地、涂生态、画河、划省份，名字自动起好，最后导出成整张地图的图片，或游戏能用的位图与表格。气候、河流、植被按物理规则推导，你改了一处，下游、下风向会跟着变。想要水晶丛林、血河、双子大陆这样的奇幻设定，可以给生态、河湖类型、星球形态写一小段脚本，存成库的文件给别人用。
 
 ## 一键开启
